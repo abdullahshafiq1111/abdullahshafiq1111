@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi 👋 I'm Abdullah Shafiq
 
-<!--
-**abdullahshafiq1111/abdullahshafiq1111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Backend Developer
 
-Here are some ideas to get you started:
+💻 B.Tech CSE Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies
+
+- Java
+- Spring Boot
+- Python
+- SQL
+- MySQL
+- MongoDB
+- REST API
+- Git & GitHub
+- Docker
+
+### Currently Learning
+
+- Microservices
+- AWS
+- Kubernetes
+
+### Projects
+
+- Online Healthcare System
+- Library Management System
+- Student Management API
+
+### Contact
+
+Email: your@email.com
+LinkedIn: linkedin.com/in/yourprofile
